@@ -5,6 +5,7 @@
 /* sample usage  text-[var(--primary-color)] */
 @theme {
   --primary-color: #113f67;
+  --green-accent: #8dc936;
 }
 
 /* Default Css */

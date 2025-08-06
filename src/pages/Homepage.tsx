@@ -1,7 +1,22 @@
-import React from "react";
+import React, { useState } from "react";
 import Contact from "../components/contact";
 import hero_image from "../assets/imgs/Hero_image.png";
+import ArticleCard from "../components/home/ArticleCard";
+import article_data from "../data.json";
+
+//images
+import image1 from "../assets/imgs/image1.png";
+import image2 from "../assets/imgs/image2.png";
+import image3 from "../assets/imgs/image3.png";
+import image4 from "../assets/imgs/image4.png";
+import image5 from "../assets/imgs/image5.png";
+import image6 from "../assets/imgs/image6.png";
+
 export default function Homepage() {
+  const [hero_section_index, setHeroSectionIndex] = useState<number>(0);
+
+  const images = [image1, image2, image3, image4, image5, image6];
+
   return (
     <div>
       <section className="block md:grid md:grid-cols-4 xl:grid-cols-5  p-6 lg:py-10  lg:px-40 space-y-10 md:space-y-0 md:gap-6 xl:gap-20">
@@ -25,7 +40,33 @@ export default function Homepage() {
           </button>
         </div>
       </section>
-      <Contact />
+
+      {/* carousel */}
+      <div className=" flex  justify-center w-full space-x-1 space-y-8">
+        {Array.from({ length: 5 }).map((__, index) => (
+          <div
+            key={index}
+            className={` size-2 rounded-full ${
+              index === hero_section_index
+                ? "bg-[var(--primary-color)]"
+                : "bg-gray-300"
+            }`}
+          ></div>
+        ))}
+      </div>
+      {/* cards */}
+      <section className=" grid grid-cols-3 px-10 space-y-10 ">
+        {article_data.map((data, index) => (
+          <ArticleCard
+            key={index}
+            title={data.title}
+            subtitle={data.subtitle}
+            date={data.date}
+            content={data.content}
+            imgSrc={images[index]}
+          />
+        ))}
+      </section>
     </div>
   );
 }

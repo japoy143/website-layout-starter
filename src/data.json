@@ -1,14 +1,44 @@
 [
   {
     "id": "1",
-    "title": "Report"
+    "title": "COMMUNITY CARE UPDATES",
+    "subtitle": "Stories of Compassion and Collective Action",
+    "date": "Jan 20, 2025 | Cotabato",
+    "content": "Stay informed and inspired with the latest efforts from communities coming together in service. From outreach programs to acts of everyday kindness, this update showcases the spirit of caring that uplifts those most in need."
   },
   {
     "id": "2",
-    "title": "Breaking News"
+    "title": "BAYANIHAN BULLETIN",
+    "subtitle": "Uniting Hands for a Better Tomorrow",
+    "date": "Feb 10, 2025 | Cotabato",
+    "content": "The Bayanihan Bulletin shares real stories of Filipinos helping Filipinos—proof that the bayanihan spirit is alive and well. Dive into updates on grassroots initiatives, volunteer work, and how ordinary people are making an extraordinary difference."
   },
   {
     "id": "3",
-    "title": "Blog Post"
+    "title": "SERVANT HEART REPORTS",
+    "subtitle": "Faith in Action, Love in Motion",
+    "date": "March 20, 2025 | Cotabato",
+    "content": "This report highlights missions and movements led by individuals and groups with hearts committed to service. Discover how faith-driven actions continue to bring hope, healing, and transformation to lives and communities."
+  },
+  {
+    "id": "4",
+    "title": "BUKAS PALAD INSIGHTS",
+    "subtitle": "Open Hands, Open Hearts",
+    "date": "Apr 18, 2025 | Cotabato",
+    "content": "Through inspiring insights and heartfelt stories, Bukas Palad Insights celebrates those who give selflessly. Learn about the journeys of givers and receivers whose lives are touched by generosity, solidarity, and shared humanity."
+  },
+  {
+    "id": "5",
+    "title": "KAPWA NEWSWIRE",
+    "subtitle": "Where Empathy Meets Action",
+    "date": "May 24, 2025 | Cotabato",
+    "content": "Kapwa Newswire brings you closer to the pulse of service and empathy in action. It’s a collection of updates on initiatives that recognize the deep bond we share as fellow human beings and our responsibility to one another."
+  },
+  {
+    "id": "6",
+    "title": "TULONG AT PAG-ASA UPDATES",
+    "subtitle": "Extending Help, Spreading Hope",
+    "date": "Aug 7, 2025 | Cotabato",
+    "content": "These updates spotlight efforts to provide timely help and lasting hope. From relief missions to community rebuilding, each story is a testament to resilience, generosity, and the enduring power of hope shared."
   }
 ]
