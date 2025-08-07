@@ -6,8 +6,8 @@ import article_data from "../data.json";
 
 //images
 import image1 from "../assets/imgs/image1.png";
-import image2 from "../assets/imgs/image2.png";
-import image3 from "../assets/imgs/image3.png";
+import image2 from "../assets/imgs/image2.jpg";
+import image3 from "../assets/imgs/image3.jpg";
 import image4 from "../assets/imgs/image4.png";
 import image5 from "../assets/imgs/image5.png";
 import image6 from "../assets/imgs/image6.png";
@@ -55,7 +55,7 @@ export default function Homepage() {
         ))}
       </div>
       {/* cards */}
-      <section className=" grid grid-cols-3 px-10 space-y-10 ">
+      <section className=" block md:grid md:grid-cols-2  lg:grid-cols-3 px-10 space-y-10">
         {article_data.map((data, index) => (
           <ArticleCard
             key={index}
@@ -67,6 +67,9 @@ export default function Homepage() {
           />
         ))}
       </section>
+
+      {/* end spacer */}
+      <div className="p-6"></div>
     </div>
   );
 }
